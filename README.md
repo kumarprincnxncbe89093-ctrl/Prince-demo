@@ -2,6 +2,16 @@
 
 A small HTML and CSS practice repository created for a Git and GitHub class.
 
+## Try the example
+
+Open `index.html` directly in your browser. The page currently displays a simple greeting. The separate `index.css` file contains a starter comment and is not linked by the HTML yet.
+
+To practice styling, link the stylesheet in the document's head and add a CSS rule. Use your browser's developer tools to inspect the page as you experiment.
+
+## Scope
+
+This is a small learning example for HTML, CSS and Git. It has no build step or package dependencies.
+
 ## Project files
 
 - `index.html` — a minimal HTML page displaying “Hello World”
